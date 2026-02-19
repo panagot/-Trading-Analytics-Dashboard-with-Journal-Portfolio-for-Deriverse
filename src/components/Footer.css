@@ -1,0 +1,18 @@
+.footer {
+  padding: 8px 24px;
+  border-top: 1px solid var(--border-subtle);
+  background: var(--bg-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.footer-version {
+  font-variant-numeric: tabular-nums;
+}
+
+.footer-status {
+  color: var(--positive);
+}

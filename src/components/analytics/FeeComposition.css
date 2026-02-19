@@ -1,0 +1,70 @@
+.fee-composition {
+  max-width: 480px;
+}
+
+.fee-total {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.fee-total strong {
+  color: var(--text-primary);
+}
+
+.fee-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.fee-row {
+  display: grid;
+  grid-template-columns: 100px 1fr 48px;
+  align-items: center;
+  gap: 12px;
+}
+
+.fee-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.fee-currency {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.fee-amount {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.fee-bar-bg {
+  height: 8px;
+  background: var(--bg-tertiary);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.fee-bar-fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 4px;
+  transition: width 0.2s;
+}
+
+.fee-pct {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.fee-composition-empty {
+  padding: 24px;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}

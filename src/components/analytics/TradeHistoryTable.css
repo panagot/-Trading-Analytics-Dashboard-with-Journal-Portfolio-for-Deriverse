@@ -1,0 +1,120 @@
+.trade-history-wrap {
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--bg-tertiary);
+}
+
+.trade-history-scroll {
+  overflow-x: auto;
+}
+
+.trade-history-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8125rem;
+}
+
+.trade-history-table th {
+  text-align: left;
+  padding: 10px 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: var(--bg-elevated);
+  border-bottom: 1px solid var(--border-subtle);
+  white-space: nowrap;
+}
+
+.trade-history-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+}
+
+.trade-history-table tbody tr:hover {
+  background: var(--bg-elevated);
+}
+
+.cell-mono {
+  font-variant-numeric: tabular-nums;
+}
+
+.cell-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.cell-annotation {
+  min-width: 140px;
+}
+
+.side-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.side-long,
+.side-buy {
+  background: rgba(34, 197, 94, 0.15);
+  color: var(--positive);
+}
+
+.side-short,
+.side-sell {
+  background: rgba(239, 68, 68, 0.15);
+  color: var(--negative);
+}
+
+.annotation-btn {
+  background: none;
+  border: 1px dashed var(--border);
+  border-radius: 6px;
+  padding: 4px 8px;
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+}
+
+.annotation-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.annotation-text {
+  color: var(--text-primary);
+}
+
+.annotation-placeholder {
+  color: var(--text-muted);
+}
+
+.annotation-edit {
+  min-width: 120px;
+}
+
+.annotation-input {
+  width: 100%;
+  background: var(--bg-secondary);
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  padding: 4px 8px;
+  color: var(--text-primary);
+  font-size: 0.75rem;
+}
+
+.annotation-input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.trade-history-empty {
+  padding: 32px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
